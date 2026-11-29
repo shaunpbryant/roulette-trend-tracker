@@ -1,0 +1,18 @@
+{
+  "name": "Roulette Trend Tracker",
+  "short_name": "Roulette Tracker",
+  "description": "Private roulette spin log and descriptive statistics",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
